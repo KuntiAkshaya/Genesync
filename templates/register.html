@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#6a11cb,#2575fc);
+}
+
+.register-box{
+width:380px;
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.register-box h2{
+margin-bottom:25px;
+color:#333;
+}
+
+.input-box{
+margin-bottom:15px;
+}
+
+.input-box input{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#f1f1f1;
+font-size:15px;
+outline:none;
+}
+
+.input-box input:focus{
+box-shadow:0 0 5px #6a11cb;
+}
+
+.register-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:25px;
+background:#8e44ad;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+transition:0.3s;
+}
+
+.register-btn:hover{
+background:#732d91;
+}
+
+.or{
+margin:20px 0;
+color:#777;
+}
+
+.social-login{
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.social-login button{
+width:40px;
+height:40px;
+border:none;
+border-radius:50%;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.fb{
+background:#3b5998;
+}
+
+.google{
+background:#db4437;
+}
+
+.bottom-text{
+margin-top:20px;
+font-size:14px;
+}
+
+.bottom-text a{
+color:#8e44ad;
+text-decoration:none;
+}
+
+.bottom-text a:hover{
+text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="register-box">
+
+<h2>Create Account</h2>
+
+<form action="/register_user" method="POST">
+
+<div class="input-box">
+<input type="text" name="fullname" placeholder="Full Name" required>
+</div>
+
+<div class="input-box">
+<input type="email" name="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-box">
+<input type="password" name="password" placeholder="Password" required>
+</div>
+
+<div class="input-box">
+<input type="password" name="confirm_password" placeholder="Confirm Password" required>
+</div>
+
+<button type="submit" class="register-btn">Register</button>
+
+</form>
+
+<p class="or">Or register with</p>
+
+<div class="social-login">
+<button class="fb">f</button>
+<button class="google">G</button>
+</div>
+
+<p class="bottom-text">
+Already have an account? <a href="/login">Login</a>
+</p>
+
+</div>
+
+</body>
+</html>
